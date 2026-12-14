@@ -2,7 +2,7 @@
   "urls": {
     "https://clinicaltrials.gov/study/NCT07067151": {
       "firstSeen": 1778935424132,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
       "sourceCategory": "clinical_regulatory"
     },
@@ -24,48 +24,6 @@
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
-    "https://www.mdpi.com/1424-8220/26/20/6425": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "Sensors Journal",
-      "sourceCategory": "academic"
-    },
-    "https://clinicaltrials.gov/study/NCT07868432": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
-      "sourceCategory": "clinical_regulatory"
-    },
-    "https://clinicaltrials.gov/study/NCT07673237": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
-      "sourceCategory": "clinical_regulatory"
-    },
-    "https://clinicaltrials.gov/study/NCT07867197": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
-      "sourceCategory": "clinical_regulatory"
-    },
-    "https://clinicaltrials.gov/study/NCT06250725": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
-      "sourceCategory": "clinical_regulatory"
-    },
-    "https://clinicaltrials.gov/study/NCT07868601": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
-      "sourceCategory": "clinical_regulatory"
-    },
-    "https://www.frontiersin.org/articles/10.3389/fdgth.2026.1967226": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "Frontiers in Digital Health",
-      "sourceCategory": "academic"
-    },
     "https://mhealth.jmir.org/2026/1/e88919": {
       "firstSeen": 1791772379501,
       "lastSeen": 1792978030801,
@@ -78,28 +36,10 @@
       "sourceName": "PLOS Digital Health",
       "sourceCategory": "academic"
     },
-    "https://www.mdpi.com/1424-8220/26/19/6354": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "Sensors Journal",
-      "sourceCategory": "academic"
-    },
     "https://pubmed.ncbi.nlm.nih.gov/42848570/": {
       "firstSeen": 1791772379501,
       "lastSeen": 1792373324835,
       "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42845242/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2610.10245": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2610.09818": {
@@ -138,33 +78,15 @@
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
-    "https://pubmed.ncbi.nlm.nih.gov/42839204/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
     "https://arxiv.org/abs/2610.02711": {
       "firstSeen": 1791772379501,
       "lastSeen": 1792978030801,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
-    "https://pubmed.ncbi.nlm.nih.gov/42826929/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
     "https://arxiv.org/abs/2610.01623": {
       "firstSeen": 1791772379501,
       "lastSeen": 1792978030801,
-      "sourceName": "arXiv eess.SP (Signal Processing)",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2610.01602": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
@@ -174,40 +96,10 @@
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
-    "https://pubmed.ncbi.nlm.nih.gov/42828860/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
     "https://pubmed.ncbi.nlm.nih.gov/42812046/": {
       "firstSeen": 1791772379501,
       "lastSeen": 1794192706666,
       "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42848565/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42816706/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42815219/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2609.36687": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2609.34978": {
@@ -298,42 +190,6 @@
       "firstSeen": 1791772379501,
       "lastSeen": 1792373324835,
       "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42817403/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://pubmed.ncbi.nlm.nih.gov/42817485/": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "PubMed: wearable health algorithms",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2609.18726": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2609.16619": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv eess.SP (Signal Processing)",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2609.16581": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
-      "sourceCategory": "academic"
-    },
-    "https://arxiv.org/abs/2609.16248": {
-      "firstSeen": 1791772379501,
-      "lastSeen": 1791772379501,
-      "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://clinicaltrials.gov/study/NCT07521696": {
@@ -524,7 +380,7 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/42913428/": {
       "firstSeen": 1792978030801,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1016,7 +872,7 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43034998/": {
       "firstSeen": 1794797713656,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1436,7 +1292,7 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43102988/": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1478,7 +1334,7 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43097840/": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796012590037,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1496,13 +1352,13 @@
     },
     "https://arxiv.org/abs/2611.33565": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://pubmed.ncbi.nlm.nih.gov/43081745/": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1532,19 +1388,19 @@
     },
     "https://arxiv.org/abs/2611.32375": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://pubmed.ncbi.nlm.nih.gov/43077729/": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.30033": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
@@ -1574,13 +1430,13 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43085116/": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.26393": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
@@ -1592,31 +1448,31 @@
     },
     "https://arxiv.org/abs/2611.23691": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.21040": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.21694": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.33196": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.20187": {
       "firstSeen": 1796012590037,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
@@ -1640,7 +1496,7 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43143420/": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1700,7 +1556,7 @@
     },
     "https://arxiv.org/abs/2612.03574": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
@@ -1712,13 +1568,13 @@
     },
     "https://pubmed.ncbi.nlm.nih.gov/43113738/": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
     "https://pubmed.ncbi.nlm.nih.gov/42371898/": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1754,31 +1610,31 @@
     },
     "https://arxiv.org/abs/2611.41402": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.41099": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.41034": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://arxiv.org/abs/2611.40625": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "arXiv eess.SP (Signal Processing)",
       "sourceCategory": "academic"
     },
     "https://pubmed.ncbi.nlm.nih.gov/43124337/": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1790,13 +1646,13 @@
     },
     "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K263888": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "openFDA Device 510(k): wearable-relevant clearances",
       "sourceCategory": "clinical_regulatory"
     },
     "https://pubmed.ncbi.nlm.nih.gov/43122697/": {
       "firstSeen": 1796617432102,
-      "lastSeen": 1796617432102,
+      "lastSeen": 1797245673212,
       "sourceName": "PubMed: wearable health algorithms",
       "sourceCategory": "academic"
     },
@@ -1805,308 +1661,470 @@
       "lastSeen": 1796617432102,
       "sourceName": "openFDA Device 510(k): wearable-relevant clearances",
       "sourceCategory": "clinical_regulatory"
+    },
+    "https://www.mdpi.com/1424-8220/26/24/7901": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "Sensors Journal",
+      "sourceCategory": "academic"
+    },
+    "https://www.medrxiv.org/content/10.64898/2026.12.11.26370234v1?rss=1": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "medRxiv: new results",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.18566": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv eess.SP (Signal Processing)",
+      "sourceCategory": "academic"
+    },
+    "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001877": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PLOS Digital Health",
+      "sourceCategory": "academic"
+    },
+    "https://clinicaltrials.gov/study/NCT06802003": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
+      "sourceCategory": "clinical_regulatory"
+    },
+    "https://clinicaltrials.gov/study/NCT07411170": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
+      "sourceCategory": "clinical_regulatory"
+    },
+    "https://clinicaltrials.gov/study/NCT05189418": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "ClinicalTrials.gov: wearables and digital biomarkers",
+      "sourceCategory": "clinical_regulatory"
+    },
+    "https://www.mdpi.com/1424-8220/26/24/7848": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "Sensors Journal",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43171537/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.16601": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv eess.SP (Signal Processing)",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.15958": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43170392/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://www.mdpi.com/1424-8220/26/24/7808": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "Sensors Journal",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43165717/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.15871": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv eess.SP (Signal Processing)",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.15331": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.15030": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv eess.SP (Signal Processing)",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43159879/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43159636/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.12447": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43155431/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43171812/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43160153/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.09126": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv cs.HC (Human-Computer Interaction)",
+      "sourceCategory": "academic"
+    },
+    "https://arxiv.org/abs/2612.08412": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "arXiv eess.SP (Signal Processing)",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43177246/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
+    },
+    "https://pubmed.ncbi.nlm.nih.gov/43177218/": {
+      "firstSeen": 1797245673212,
+      "lastSeen": 1797245673212,
+      "sourceName": "PubMed: wearable health algorithms",
+      "sourceCategory": "academic"
     }
   },
   "sourceHealth": {
     "rss:medRxiv: new results": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:bioRxiv: new results": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:npj Digital Medicine": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Nature Biomedical Engineering": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:JMIR mHealth and uHealth": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Lancet Digital Health": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:PLOS Digital Health": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:IEEE Journal of Biomedical and Health Informatics (JBHI)": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Frontiers in Digital Health": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Sensors Journal": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Apple Machine Learning Research": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Google Research Blog": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Google DeepMind Blog": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:MobiHealthNews": {
-      "consecutiveErrors": 9,
+      "consecutiveErrors": 10,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:9to5Mac": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:9to5Google": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:Fierce Healthcare": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "rss:FDA MedWatch Safety Alerts": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:PubMed: wearable health algorithms": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:arXiv eess.SP (Signal Processing)": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:arXiv cs.HC (Human-Computer Interaction)": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:ClinicalTrials.gov: wearables and digital biomarkers": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:openFDA Device 510(k): wearable-relevant clearances": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:openFDA Device PMA: wearable-relevant approvals": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "api:openFDA Device Recall: wearable-relevant recalls": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 3,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 4,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Apple Newsroom / Watch": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Apple Developer HealthKit / WorkoutKit / watchOS": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Google Blog / Fitbit": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Android Developers Health & Fitness": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Android Health Connect Release Notes": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 9,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 10,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Samsung Global Newsroom (Digital Health)": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Samsung Developers Health": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Samsung Research Publications": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 1,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Huawei Health Kit": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Xiaomi Global Wearables": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Garmin Developers": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Oura Science & Research": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Oura Developer API": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 9,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 10,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:WHOOP / The Locker": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:WHOOP Developer API": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 6,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 7,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Withings Newsroom": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Withings API / Research": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 1,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 0,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Dexcom News": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Dexcom Developer API": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 5,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 6,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Abbott Biowearables": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 1,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Levels Blog": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:MedTech Dive": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Healthcare IT News": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Rock Health Insights": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 4,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 5,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Digital Health Wire": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:DC Rainmaker": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:NeurIPS Health Workshops / OpenReview": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:ICML Health Workshops / PMLR": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:IEEE EMBC Proceedings": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:IEEE BIBM Proceedings": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:ACM IMWUT / UbiComp": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:ISWC Proceedings": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:IEEE Sensors / Wearable Proceedings": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:Digital Biomarkers Journal": {
       "consecutiveErrors": 0,
-      "consecutiveEmpty": 2,
-      "lastScheduledRunId": "47748963463"
+      "consecutiveEmpty": 3,
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:MobiHealthNews": {
       "consecutiveErrors": 0,
       "consecutiveEmpty": 0,
-      "lastScheduledRunId": "47748963463"
+      "lastScheduledRunId": "49269832685"
     },
     "tavily:IEEE Journal of Biomedical and Health Informatics (JBHI)": {
       "consecutiveErrors": 0,
@@ -9153,6 +9171,791 @@
           "name": "IEEE Sensors / Wearable Proceedings",
           "fetched": 10,
           "datePassed": 10,
+          "qualityKept": 5,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Digital Biomarkers Journal",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "MobiHealthNews",
+          "fetched": 10,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": true,
+          "status": "date_exhausted"
+        }
+      ],
+      "findings": []
+    },
+    {
+      "runId": "49269832685",
+      "attempt": 1,
+      "event": "schedule",
+      "startedAt": "2026-12-14T10:54:32.852Z",
+      "createdAt": "2026-12-14T10:54:24Z",
+      "jobStartedAt": "2026-12-14T10:54:27Z",
+      "targetAt": "2026-12-13T23:30:00.000Z",
+      "triggerDelaySeconds": 41064,
+      "queueDelaySeconds": 3,
+      "acceptedAt": "2026-12-14T10:54:49.089Z",
+      "completedAt": "2026-12-14T10:54:49.100Z",
+      "outcome": "passed",
+      "publication": "prepared",
+      "coverageStatus": "degraded",
+      "itemCount": 55,
+      "warnings": [
+        "MobiHealthNews: RSS fallback returned no dated items in the window",
+        "MobiHealthNews: HTTP 403",
+        "PubMed: wearable health algorithms: coverage incomplete",
+        "PubMed: wearable health algorithms: PubMed results truncated at 1000 of 1098",
+        "MobiHealthNews: all 10 fetched items were rejected by the date window"
+      ],
+      "sources": [
+        {
+          "method": "rss",
+          "name": "medRxiv: new results",
+          "fetched": 30,
+          "datePassed": 30,
+          "candidates": 3,
+          "kept": 1,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "rss",
+          "name": "bioRxiv: new results",
+          "fetched": 30,
+          "datePassed": 30,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "npj Digital Medicine",
+          "fetched": 8,
+          "datePassed": 8,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Nature Biomedical Engineering",
+          "fetched": 8,
+          "datePassed": 8,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "JMIR mHealth and uHealth",
+          "fetched": 10,
+          "datePassed": 10,
+          "candidates": 6,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Lancet Digital Health",
+          "fetched": 29,
+          "datePassed": 14,
+          "candidates": 1,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "PLOS Digital Health",
+          "fetched": 30,
+          "datePassed": 30,
+          "candidates": 3,
+          "kept": 1,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "rss",
+          "name": "IEEE Journal of Biomedical and Health Informatics (JBHI)",
+          "fetched": 50,
+          "datePassed": 4,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Frontiers in Digital Health",
+          "fetched": 20,
+          "datePassed": 20,
+          "candidates": 1,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Sensors Journal",
+          "fetched": 100,
+          "datePassed": 100,
+          "candidates": 5,
+          "kept": 3,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "rss",
+          "name": "Apple Machine Learning Research",
+          "fetched": 10,
+          "datePassed": 10,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Google Research Blog",
+          "fetched": 100,
+          "datePassed": 9,
+          "candidates": 2,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Google DeepMind Blog",
+          "fetched": 100,
+          "datePassed": 11,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "MobiHealthNews",
+          "fetched": 0,
+          "datePassed": 0,
+          "candidates": 0,
+          "kept": 0,
+          "error": "HTTP 403",
+          "warnings": [],
+          "partial": false,
+          "fallbackStatus": "completed",
+          "status": "failed"
+        },
+        {
+          "method": "rss",
+          "name": "9to5Mac",
+          "fetched": 100,
+          "datePassed": 100,
+          "candidates": 6,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "9to5Google",
+          "fetched": 100,
+          "datePassed": 100,
+          "candidates": 6,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "Fierce Healthcare",
+          "fetched": 25,
+          "datePassed": 22,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "rss",
+          "name": "FDA MedWatch Safety Alerts",
+          "fetched": 20,
+          "datePassed": 20,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "api",
+          "name": "PubMed: wearable health algorithms",
+          "fetched": 1000,
+          "datePassed": 676,
+          "candidates": 671,
+          "kept": 22,
+          "error": null,
+          "warnings": [
+            "PubMed results truncated at 1000 of 1098"
+          ],
+          "partial": true,
+          "status": "partial"
+        },
+        {
+          "method": "api",
+          "name": "arXiv eess.SP (Signal Processing)",
+          "fetched": 37,
+          "datePassed": 37,
+          "candidates": 37,
+          "kept": 11,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "api",
+          "name": "arXiv cs.HC (Human-Computer Interaction)",
+          "fetched": 42,
+          "datePassed": 42,
+          "candidates": 37,
+          "kept": 12,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "api",
+          "name": "ClinicalTrials.gov: wearables and digital biomarkers",
+          "fetched": 25,
+          "datePassed": 25,
+          "candidates": 9,
+          "kept": 4,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "api",
+          "name": "openFDA Device 510(k): wearable-relevant clearances",
+          "fetched": 100,
+          "datePassed": 100,
+          "candidates": 3,
+          "kept": 1,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "ok"
+        },
+        {
+          "method": "api",
+          "name": "openFDA Device PMA: wearable-relevant approvals",
+          "fetched": 79,
+          "datePassed": 77,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "filtered"
+        },
+        {
+          "method": "api",
+          "name": "openFDA Device Recall: wearable-relevant recalls",
+          "fetched": 0,
+          "datePassed": 0,
+          "candidates": 0,
+          "kept": 0,
+          "error": null,
+          "warnings": [],
+          "partial": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Apple Newsroom / Watch",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 4,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Apple Developer HealthKit / WorkoutKit / watchOS",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 3,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Google Blog / Fitbit",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 10,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Android Developers Health & Fitness",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Android Health Connect Release Notes",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Samsung Global Newsroom (Digital Health)",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 9,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Samsung Developers Health",
+          "fetched": 9,
+          "datePassed": 9,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Samsung Research Publications",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Huawei Health Kit",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 9,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Xiaomi Global Wearables",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 1,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Garmin Developers",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 3,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Oura Science & Research",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 2,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Oura Developer API",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "WHOOP / The Locker",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 8,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "WHOOP Developer API",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Withings Newsroom",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 3,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Withings API / Research",
+          "fetched": 4,
+          "datePassed": 4,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Dexcom News",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 6,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Dexcom Developer API",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Abbott Biowearables",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Levels Blog",
+          "fetched": 3,
+          "datePassed": 3,
+          "qualityKept": 2,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "MedTech Dive",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 8,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Healthcare IT News",
+          "fetched": 10,
+          "datePassed": 8,
+          "qualityKept": 7,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "Rock Health Insights",
+          "fetched": 0,
+          "datePassed": 0,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "empty"
+        },
+        {
+          "method": "tavily",
+          "name": "Digital Health Wire",
+          "fetched": 10,
+          "datePassed": 9,
+          "qualityKept": 7,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "DC Rainmaker",
+          "fetched": 4,
+          "datePassed": 4,
+          "qualityKept": 2,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "NeurIPS Health Workshops / OpenReview",
+          "fetched": 6,
+          "datePassed": 6,
+          "qualityKept": 6,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "ICML Health Workshops / PMLR",
+          "fetched": 10,
+          "datePassed": 9,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "IEEE EMBC Proceedings",
+          "fetched": 10,
+          "datePassed": 10,
+          "qualityKept": 9,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "IEEE BIBM Proceedings",
+          "fetched": 10,
+          "datePassed": 6,
+          "qualityKept": 0,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "ACM IMWUT / UbiComp",
+          "fetched": 10,
+          "datePassed": 8,
+          "qualityKept": 1,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "ISWC Proceedings",
+          "fetched": 10,
+          "datePassed": 5,
+          "qualityKept": 1,
+          "finalKept": 0,
+          "kept": 0,
+          "capped": 0,
+          "error": null,
+          "fallback": false,
+          "status": "filtered"
+        },
+        {
+          "method": "tavily",
+          "name": "IEEE Sensors / Wearable Proceedings",
+          "fetched": 10,
+          "datePassed": 9,
           "qualityKept": 5,
           "finalKept": 0,
           "kept": 0,
